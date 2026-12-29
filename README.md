@@ -30,11 +30,22 @@ I design, build and launch my own AI, web and iOS apps.
 
 | Product | What it does | Built with |
 | --- | --- | --- |
-| [**LARPR**](https://larpr.app/) | Daily challenges, roadmaps and No-AI builds that keep your tech skills sharp. | Web, iOS |
 | [**BestLeadPH**](https://bestleadph.com/) | AI agents that find, qualify and organize local business leads, with a built-in CRM. | React, TypeScript, FastAPI, n8n |
 | [**Juan AI**](https://juan-ai.sabsi.sbs/) | Developer mentor that turns a career goal into one clear next task. | Next.js, TypeScript |
 | [**PreviewMyApp**](https://previewmyapp.sabsi.sbs/) | Turns app screenshots into store graphics, device mockups and preview videos. | React, TanStack, Remotion |
 | [**Lollibong PH**](https://www.lollibongph.com/) | Online store for honey-and-herb candies, with COD and GCash checkout. | Next.js, TypeScript |
+
+## 🤝 Client web apps
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **RXN3D** | Case management platform for dental labs and offices. | React, Vue, Next.js, Laravel, RabbitMQ |
+| **Waal.ai** | AI interview guides and insights from live conversations. | React, TypeScript, Python, LangChain, Azure |
+| **Teko Philippines** | Online booking for aircon, appliance and electrician services. | Laravel, React, RabbitMQ, Elasticsearch |
+| **Earn-Books** | SaaS accounting with invoicing and subscription billing. | Vue, Laravel, Stripe |
+| **IntelHouse** | Lead generation and CRM for home improvement sales teams. | React, Next.js, Laravel |
+| **MyMoovz** | Moving-home platform for property managers and tenants. | Laravel, React |
+| **FootballerLife** | Social platform for football fans. | React, Laravel, Algolia |
 
 ## 🛠️ Tech stack
 
